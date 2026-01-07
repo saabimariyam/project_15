@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo</title>
+    <style>
+        body {
+            font-family: "Cambria, Cochin, Georgia,Times, 'Times New Roman', serif";
+            background-image: url("Wallpaper.jpeg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-color: rgb(56, 62, 67);
+            background-blend-mode: overlay;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .main {
+            margin-top: 100px;
+            background: transparent;
+            width: 80vw;
+        }
+
+        input {
+            background: transparent;
+            width: 100%;
+            padding: 12px 10px;
+            outline: none;
+            border: none;
+            border-bottom: 3px solid gray;
+            color: white;
+            font-size: larger;
+            border-radius: 10px;
+        }
+
+        input::placeholder {
+            color: rgb(206, 204, 204);
+        }
+
+        input:hover {
+            background-color: rgb(64, 62, 62);
+            border: none;
+        }
+
+        .link {
+            text-decoration: none;
+            color: white;
+            font-size: large;
+            font-weight: bolder;
+            padding-right: 20px;
+            padding: 5px 20px 0 20px;
+            margin-top: 10px;
+        }
+
+        .link:hover {
+            border-bottom: 2px solid darkgrey;
+        }
+
+        .links {
+
+            display: flex;
+            justify-content: space-between;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <input type="search" placeholder="Search Here.....">
+    </div>
+    <div class="links">
+        <a class="link" href="#">Home</a>
+        <a class="link" href="#">About Us</a>
+        <a class="link" href="#">Options</a>
+        <a class="link" href="#">More</a>
+    </div>
+</body>
+
+</html>
